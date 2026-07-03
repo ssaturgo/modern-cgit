@@ -16,6 +16,9 @@ to practice CSS layouts and UI design.
 ---
 
 ## Previews
+![index_preview](./previews/index_preview.png "index_preview")
+
+![commit_preview](./previews/commit_preview.png "commit_preview")
 
 ---
 
